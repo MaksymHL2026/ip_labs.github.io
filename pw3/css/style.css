@@ -1,0 +1,212 @@
+/* Page */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Header and menu */
+header {
+    background-color: #333;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    margin: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus {
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    margin: 20px 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #0654b3;
+}
+
+/* Trivia */
+.trivia-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.trivia-item img {
+    width: 150px;
+    height: auto;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+/* Categories */
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.categories a {
+    color: #0654b3;
+    text-decoration: none;
+}
+
+.categories a:hover,
+.categories a:focus {
+    color: #033a7d;
+    text-decoration: underline;
+}
+
+/* Scores */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 8px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background-color: #333;
+    color: white;
+}
+
+/* Subscribe */
+button {
+    padding: 10px 20px;
+    font: inherit;
+    color: white;
+    background-color: #0654b3;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus {
+    background-color: #033a7d;
+}
+
+.subscribe-button {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Contact form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-top: 10px;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #767676;
+    border-radius: 5px;
+}
+
+.contact-form label,
+.contact-form button {
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    padding: 10px 20px;
+    text-align: center;
+    color: white;
+    background-color: #333;
+}
+
+/* Text for screen readers only */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+    .trivia-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .trivia-item img {
+        margin-right: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .subscribe-button {
+        animation: none;
+    }
+}

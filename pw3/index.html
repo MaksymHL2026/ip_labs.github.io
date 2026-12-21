@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="World Trivia: quizzes, categories, player scores and a daily puzzle.">
+    <title>World Trivia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="Main navigation">
+            <ul class="menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>World Trivia</h1>
+            <p>World Trivia is a place to test what you know about the world. Read interesting facts, choose a category, compare your results with other players and get a new puzzle every day.</p>
+        </section>
+
+        <section id="trivia">
+            <h2>Trivia</h2>
+            <article class="trivia-item">
+                <img src="images/geography.svg" alt="Globe with continents" width="150" height="110">
+                <div>
+                    <h3>Geography</h3>
+                    <p>The Pacific is the largest ocean. It covers more area than all the land on Earth.</p>
+                </div>
+            </article>
+            <article class="trivia-item">
+                <img src="images/space.svg" alt="Planet with a ring among stars" width="150" height="110">
+                <div>
+                    <h3>Space</h3>
+                    <p>A day on Venus is longer than its year, because the planet rotates very slowly.</p>
+                </div>
+            </article>
+            <article class="trivia-item">
+                <img src="images/history.svg" alt="Ancient temple with columns" width="150" height="110">
+                <div>
+                    <h3>History</h3>
+                    <p>The Great Pyramid of Giza was the tallest human-made structure for about 3,800 years.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="categories">
+            <h2>Categories</h2>
+            <ul class="categories">
+                <li><a href="#trivia">Geography</a></li>
+                <li><a href="#trivia">Space</a></li>
+                <li><a href="#trivia">History</a></li>
+                <li><a href="#trivia">Science</a></li>
+                <li><a href="#trivia">Sports</a></li>
+            </ul>
+        </section>
+
+        <section id="scores">
+            <h2>Scores</h2>
+            <div class="table-wrapper">
+                <table>
+                    <caption class="sr-only">Top five players of World Trivia</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Rank</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Score</th>
+                            <th scope="col">Country</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Olena</td><td>980</td><td>Ukraine</td><td>Geography</td><td><time datetime="2026-12-18">18.12.2026</time></td></tr>
+                        <tr><td>2</td><td>Lukas</td><td>945</td><td>Germany</td><td>Science</td><td><time datetime="2026-12-15">15.12.2026</time></td></tr>
+                        <tr><td>3</td><td>Marta</td><td>910</td><td>Poland</td><td>History</td><td><time datetime="2026-12-11">11.12.2026</time></td></tr>
+                        <tr><td>4</td><td>James</td><td>875</td><td>Canada</td><td>Space</td><td><time datetime="2026-12-07">07.12.2026</time></td></tr>
+                        <tr><td>5</td><td>Sofia</td><td>840</td><td>Spain</td><td>Sports</td><td><time datetime="2026-12-02">02.12.2026</time></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="subscribe">
+            <h2>Subscribe</h2>
+            <p>Get one new puzzle every day.</p>
+            <button type="button" class="subscribe-button" aria-label="Subscribe to Puzzle of the Day">Subscribe to Puzzle of the Day</button>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Have a question or an idea for a new quiz? Send us a message.</p>
+            <form class="contact-form" action="#" method="get">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 World Trivia</p>
+    </footer>
+</body>
+</html>
