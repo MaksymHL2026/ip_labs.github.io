@@ -40,7 +40,7 @@ img {
     border-color: #e08a00;
 }
 
-/* ===== Header: events (Flexbox) ===== */
+
 #events_container {
     display: flex;
     justify-content: center;
@@ -111,7 +111,7 @@ img {
     color: #0b5ea8;
 }
 
-/* ===== Main: news (Grid) ===== */
+
 main {
     padding: 40px 20px;
 }
@@ -183,7 +183,7 @@ main {
     color: #e08a00;
 }
 
-/* ===== Animation ===== */
+
 @keyframes fade-up {
     from {
         opacity: 0;
@@ -195,7 +195,7 @@ main {
     }
 }
 
-/* ===== Tablet: 768px - 1023px (2 columns) ===== */
+
 @media (min-width: 768px) and (max-width: 1023px) {
     .event {
         flex: 0 0 calc((100% - 20px) / 2);
@@ -206,7 +206,7 @@ main {
     }
 }
 
-/* ===== Mobile: up to 767px (1 column) ===== */
+
 @media (max-width: 767px) {
     .event {
         flex: 0 0 100%;
