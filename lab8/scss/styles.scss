@@ -1,4 +1,4 @@
-// ===== Змінні: кольори =====
+
 $primary-color: #0b5ea8;
 $secondary-color: #e08a00;
 $text-color: #222222;
@@ -7,7 +7,7 @@ $white-color: #ffffff;
 $light-bg: #f1f1f1;
 $header-border-color: #1c2f6e;
 
-// ===== Змінні: шрифти =====
+
 $font-family-base: (Arial, Helvetica, sans-serif);
 $font-size-xs: 11px;
 $font-size-small: 13px;
@@ -16,7 +16,7 @@ $font-size-base: 16px;
 $font-size-title-mobile: 18px;
 $font-size-title: 20px;
 
-// ===== Брекпоінти та міксина =====
+
 $breakpoints: (
     mobile: 576px,
     tablet: 768px,
@@ -31,7 +31,7 @@ $breakpoints: (
     }
 }
 
-// ===== Загальні стилі =====
+
 * {
     margin: 0;
     padding: 0;
@@ -78,7 +78,7 @@ img {
     }
 }
 
-// ===== Header: події (Flexbox) =====
+
 #events_container {
     display: flex;
     justify-content: center;
@@ -157,7 +157,7 @@ img {
     }
 }
 
-// ===== Main: новини (Grid) =====
+
 main {
     padding: 40px 20px;
 
@@ -237,7 +237,7 @@ main {
     }
 }
 
-// ===== Анімація =====
+
 @keyframes fade-up {
     from {
         opacity: 0;
